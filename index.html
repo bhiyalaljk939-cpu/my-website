@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Website</title>
+<style>
+  :root {
+    --bg: #0b0f19;
+    --card: #141a2a;
+    --accent: #6c5ce7;
+    --accent2: #00cec9;
+    --text: #e8ecf5;
+    --muted: #9aa5bd;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  header {
+    padding: 2rem 1.5rem;
+    text-align: center;
+    background: linear-gradient(135deg, var(--accent), var(--accent2));
+  }
+  header h1 { font-size: 2.2rem; letter-spacing: -1px; }
+  header p { opacity: .9; margin-top: .4rem; }
+  nav { margin-top: 1.2rem; }
+  nav a {
+    color: #fff; text-decoration: none; margin: 0 .6rem;
+    font-size: .9rem; padding-bottom: 2px; border-bottom: 2px solid transparent;
+  }
+  nav a:hover { border-color: #fff; }
+  section { max-width: 760px; margin: 0 auto; padding: 3rem 1.5rem; }
+  h2 { font-size: 1.5rem; margin-bottom: 1rem; color: var(--accent2); }
+  .card {
+    background: var(--card); border-radius: 14px; padding: 1.5rem;
+    margin-bottom: 1rem; box-shadow: 0 8px 24px rgba(0,0,0,.25);
+  }
+  .skills { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .skill {
+    background: rgba(108,92,231,.18); color: #c3baff;
+    padding: .35rem .8rem; border-radius: 999px; font-size: .85rem;
+    border: 1px solid rgba(108,92,231,.4);
+  }
+  footer {
+    text-align: center; padding: 2rem; color: var(--muted);
+    border-top: 1px solid rgba(255,255,255,.08); font-size: .85rem;
+  }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Your Name</h1>
+    <p>Building things for the web.</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About</h2>
+    <div class="card">
+      <p>Hello. I'm a developer who enjoys turning ideas into clean, useful web experiences. This is my little corner of the internet.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="card skills">
+      <span class="skill">HTML</span>
+      <span class="skill">CSS</span>
+      <span class="skill">JavaScript</span>
+      <span class="skill">React</span>
+      <span class="skill">Node.js</span>
+      <span class="skill">Python</span>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+      <p>Email: <a href="mailto:you@example.com" style="color:var(--accent2)">you@example.com</a></p>
+    </div>
+  </section>
+
+  <footer>Built with care. Edit the placeholders to make it yours.</footer>
+</body>
+</html>

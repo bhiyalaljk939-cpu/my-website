@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Blog</title>
+<style>
+  :root {
+    --bg: #f7f5f2;
+    --paper: #ffffff;
+    --ink: #22252b;
+    --muted: #71767f;
+    --brand: #c0654f;
+    --line: #e9e4dd;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Georgia, "Times New Roman", serif; background: var(--bg); color: var(--ink); line-height: 1.7; }
+  header { background: var(--paper); border-bottom: 1px solid var(--line); padding: 2rem 1.5rem 1.2rem; text-align: center; }
+  header h1 { font-size: 2.6rem; letter-spacing: -1px; }
+  header p { color: var(--muted); font-style: italic; margin-top: .3rem; }
+  nav { margin-top: 1.2rem; }
+  nav a { color: var(--ink); text-decoration: none; margin: 0 .7rem; font-family: sans-serif; font-size: .82rem; text-transform: uppercase; letter-spacing: .08em; }
+  nav a:hover { color: var(--brand); }
+  .wrap { max-width: 940px; margin: 0 auto; padding: 2.5rem 1.5rem; display: grid; grid-template-columns: 1fr 240px; gap: 2.5rem; }
+  .post { background: var(--paper); border: 1px solid var(--line); border-radius: 6px; padding: 1.8rem; margin-bottom: 1.5rem; }
+  .post .meta { font-family: sans-serif; font-size: .75rem; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+  .post h2 { font-size: 1.6rem; margin: .5rem 0 .7rem; }
+  .post h2 a { color: var(--ink); text-decoration: none; }
+  .post h2 a:hover { color: var(--brand); }
+  .post p { color: #3c414a; }
+  .read { display: inline-block; margin-top: 1rem; font-family: sans-serif; font-size: .8rem; color: var(--brand); text-decoration: none; }
+  aside .box { background: var(--paper); border: 1px solid var(--line); border-radius: 6px; padding: 1.2rem; margin-bottom: 1.5rem; }
+  aside h3 { font-family: sans-serif; font-size: .85rem; text-transform: uppercase; letter-spacing: .08em; margin-bottom: .8rem; }
+  aside ul { list-style: none; }
+  aside li { padding: .3rem 0; font-size: .9rem; color: #3c414a; }
+  footer { text-align: center; padding: 2rem; color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line); }
+  @media (max-width: 720px) { .wrap { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Notes &amp; Thoughts</h1>
+    <p>A personal blog about building, learning, and life.</p>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Articles</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <div class="wrap">
+    <main>
+      <article class="post">
+        <div class="meta">May 12, 2026 · Ideas</div>
+        <h2><a href="#">Building Small Things Well</a></h2>
+        <p>There is a quiet satisfaction in making something simple that just works. No grand architecture, no endless dependencies. Just a clear idea, executed cleanly. This blog is one of those small things.</p>
+        <a class="read" href="#">Read more →</a>
+      </article>
+
+      <article class="post">
+        <div class="meta">April 28, 2026 · Notes</div>
+        <h2><a href="#">A Simple Way to Learn Anything</a></h2>
+        <p>Pick one small project. Build it without looking up every answer. Then rebuild it properly. The second pass is where the real learning happens, because now you know what the pieces are for.</p>
+        <a class="read" href="#">Read more →</a>
+      </article>
+
+      <article class="post">
+        <div class="meta">April 10, 2026 · Life</div>
+        <h2><a href="#">Why I Keep a Notebook</a></h2>
+        <p>Ideas are slippery. Write them down and they become real things you can return to. A notebook is less a productivity system and more a place to keep the interesting bits of the day.</p>
+        <a class="read" href="#">Read more →</a>
+      </article>
+    </main>
+
+    <aside>
+      <div class="box">
+        <h3>Categories</h3>
+        <ul>
+          <li>Ideas</li>
+          <li>Notes</li>
+          <li>Life</li>
+          <li>Projects</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>About</h3>
+        <p style="font-size:.9rem;color:#3c414a">A place for short thoughts and small projects. Updated whenever something is worth writing down.</p>
+      </div>
+    </aside>
+  </div>
+
+  <footer>© 2026 Notes &amp; Thoughts. Built with care.</footer>
+</body>
+</html>

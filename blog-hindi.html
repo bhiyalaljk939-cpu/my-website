@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>मेरी ब्लॉग — हिंदी</title>
+<style>
+  :root {
+    --bg: #f7f5f2;
+    --paper: #ffffff;
+    --ink: #22252b;
+    --muted: #71767f;
+    --brand: #c0654f;
+    --line: #e9e4dd;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Noto Serif Devanagari", Georgia, serif; background: var(--bg); color: var(--ink); line-height: 1.9; }
+  header { background: var(--paper); border-bottom: 1px solid var(--line); padding: 2rem 1.5rem 1.2rem; text-align: center; }
+  header h1 { font-size: 2.4rem; letter-spacing: -1px; }
+  header p { color: var(--muted); margin-top: .3rem; }
+  nav { margin-top: 1.2rem; }
+  nav a { color: var(--ink); text-decoration: none; margin: 0 .7rem; font-family: sans-serif; font-size: .85rem; }
+  nav a:hover { color: var(--brand); }
+  .wrap { max-width: 940px; margin: 0 auto; padding: 2.5rem 1.5rem; display: grid; grid-template-columns: 1fr 240px; gap: 2.5rem; }
+  .post { background: var(--paper); border: 1px solid var(--line); border-radius: 6px; padding: 1.8rem; margin-bottom: 1.5rem; }
+  .post .meta { font-family: sans-serif; font-size: .78rem; color: var(--muted); }
+  .post h2 { font-size: 1.6rem; margin: .5rem 0 .7rem; }
+  .post h2 a { color: var(--ink); text-decoration: none; }
+  .post h2 a:hover { color: var(--brand); }
+  .post p { color: #3c414a; }
+  .read { display: inline-block; margin-top: 1rem; font-family: sans-serif; font-size: .85rem; color: var(--brand); text-decoration: none; }
+  aside .box { background: var(--paper); border: 1px solid var(--line); border-radius: 6px; padding: 1.2rem; margin-bottom: 1.5rem; }
+  aside h3 { font-family: sans-serif; font-size: .9rem; margin-bottom: .8rem; }
+  aside ul { list-style: none; }
+  aside li { padding: .25rem 0; font-size: .92rem; color: #3c414a; }
+  footer { text-align: center; padding: 2rem; color: var(--muted); font-size: .85rem; border-top: 1px solid var(--line); }
+  @media (max-width: 720px) { .wrap { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+  <header>
+    <h1>विचार और बातें</h1>
+    <p>बनाने, सीखने और जीवन के बारे में एक निजी ब्लॉग।</p>
+    <nav>
+      <a href="#">होम</a>
+      <a href="#">लेख</a>
+      <a href="#">परिचय</a>
+      <a href="#">संपर्क</a>
+    </nav>
+  </header>
+
+  <div class="wrap">
+    <main>
+      <article class="post">
+        <div class="meta">12 मई, 2026 · विचार</div>
+        <h2><a href="#">छोटी चीज़ों को अच्छा बनाना</a></h2>
+        <p>किसी सरल चीज़ को बना कर उसे सही ढंग से काम करते देखने में एक अजीब संतोष होता है। न कोई बड़ी योजना, न ही अनंत निर्भरताएँ — बस एक स्पष्ट विचार और उसे साफ़ तरीके से पूरा करना।</p>
+        <a class="read" href="#">और पढ़ें →</a>
+      </article>
+
+      <article class="post">
+        <div class="meta">28 अप्रैल, 2026 · नोट्स</div>
+        <h2><a href="#">कुछ भी सीखने का एक सरल तरीका</a></h2>
+        <p>एक छोटा प्रोजेक्ट चुनें। हर जवाब खोजे बिना उसे बनाएँ। फिर उसे ठीक से दोबारा बनाएँ। असली सीख दूसरे चरण में होती है, क्योंकि तब आपको पता होता है कि हर हिस्सा किस काम का है।</p>
+        <a class="read" href="#">और पढ़ें →</a>
+      </article>
+
+      <article class="post">
+        <div class="meta">10 अप्रैल, 2026 · जीवन</div>
+        <h2><a href="#">मैं डायरी क्यों रखता हूँ</a></h2>
+        <p>विचार फिसलने वाले होते हैं। उन्हें लिख देने पर वे असली चीज़ बन जाते हैं जिन्हें आप वापस पढ़ सकते हैं। डायरी कोई उत्पादकता प्रणाली नहीं, बस दिन की रोचक बातों को संभालने की जगह है।</p>
+        <a class="read" href="#">और पढ़ें →</a>
+      </article>
+    </main>
+
+    <aside>
+      <div class="box">
+        <h3>श्रेणियाँ</h3>
+        <ul>
+          <li>विचार</li>
+          <li>नोट्स</li>
+          <li>जीवन</li>
+          <li>प्रोजेक्ट</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>परिचय</h3>
+        <p style="font-size:.92rem;color:#3c414a">छोटे विचारों और छोटे प्रोजेक्ट्स के लिए एक जगह। जब भी कुछ लिखने लायक हो, यहाँ आ जाता है।</p>
+      </div>
+    </aside>
+  </div>
+
+  <footer>© 2026 विचार और बातें · प्यार से बनाया गया।</footer>
+</body>
+</html>
